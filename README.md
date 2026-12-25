@@ -153,4 +153,8 @@ Computer Science and Engineering | AI/ML and Full-Stack Development
 
 ---
 
+## Live Demo
+Try the application: https://sms-spam-detector-u.streamlit.app/
+The application uses a trained machine learning pipeline to classify SMS messages as spam or legitimate.
+
 *This project was developed for learning and demonstrating NLP-based machine learning classification.*
